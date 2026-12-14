@@ -10,11 +10,11 @@ Legenda: ✅ feito e verificado · 🟡 pronto, aguardando você · ⛔ não apl
 |---|---|---|---|---|---|---|
 | Diagnóstico do ambiente | ✅ | Nenhuma alteração | Coleta de SO, hardware, apps, microfones e permissões | fifine e microfone interno ativos; permissão liberada; 2 layouts de teclado | Nenhuma | Nenhuma |
 | Pesquisa nas fontes oficiais | ✅ | Nenhuma | Docs da Wispr, do Claude Code e do Handy e transcrição do vídeo | Atalhos pedidos = padrão da Wispr; tap envia sozinho; snippets sem importação | Nenhuma | Nenhuma |
-| Instalação da Wispr Flow | ✅ | winget `WisprFlow.WisprFlow` 1.6.1818, por usuário | Hash do winget + assinatura Authenticode | Hash verificado; assinatura válida (Wispr AI, Inc.) | Login | Entrar na conta |
-| Configuração da Wispr (idioma, microfone, privacidade, estilo) | 🟡 | Passo a passo em `configuracoes/instrucoes.md` §1 | Não testado: precisa de login e da interface | Não testado | Tudo | Seguir os passos 1 a 7 |
-| Atalhos Ctrl+Win / Ctrl+Win+Espaço / Alt+Shift+Z | 🟡 | Padrão do app, nenhuma mudança necessária | Análise de conflitos (layouts, VS Code, Windows) | 2 riscos: Win+Ctrl+Espaço e Alt+Shift trocam o layout | Teste real | Ditar e ver se o layout muda |
-| Dicionário (891 entradas) | 🟡 | `dicionario-wispr-flow.csv` + versão essencial com 200 | Validador próprio: formato oficial, BOM, colunas, ≤60 caracteres, duplicatas, palavras comuns | OK, 0 problemas; 519 termos + 372 correções | Importar | Dictionary → Import |
-| Snippets (34) | 🟡 | `snippets/*.md`, `snippets.json`, CSV | Gerador valida gatilho ≤60 e expansão ≤4.000 | OK, maior expansão com 575 caracteres | Cadastrar | Rodar `copiar-snippets.ps1` |
+| Instalação da Wispr Flow | ✅ | winget `WisprFlow.WisprFlow` 1.6.1818, por usuário | Hash do winget + assinatura Authenticode | Hash verificado; assinatura válida (Wispr AI, Inc.). Login feito após o reinício | Nenhuma | Nenhuma |
+| Configuração da Wispr (idioma, microfone, privacidade, estilo) | 🟡 | Passo a passo em `configuracoes/instrucoes.md` §1 | Ditado real no Bloco de Notas (14/12) | Ditado funcionou | Confirmar idioma pt-BR, microfone fifine e privacidade | Conferir em Settings |
+| Atalhos Ctrl+Win / Ctrl+Win+Espaço / Alt+Shift+Z | 🟡 | Padrão do app, nenhuma mudança necessária | Análise de conflitos + teste real do Ctrl+Win no Bloco de Notas (14/12) | Ctrl+Win: ditado ok e **layout não mudou**. Ainda há risco em Win+Ctrl+Espaço e Alt+Shift | Testar Ctrl+Win+Espaço e Alt+Shift+Z | Testar os dois atalhos restantes |
+| Dicionário (891 entradas) | ✅ | `dicionario-wispr-flow.csv` + versão essencial com 200 | Validador próprio: formato oficial, BOM, colunas, ≤60 caracteres, duplicatas, palavras comuns | OK, 0 problemas; 519 termos + 372 correções. Versão completa importada na Wispr (14/12) | Nenhuma | Nenhuma |
+| Snippets (34) | ✅ | `snippets/*.md`, `snippets.json`, CSV | Gerador valida gatilho ≤60 e expansão ≤4.000 | OK, maior expansão com 575 caracteres. Os 34 cadastrados; "comando desenvolva esse projeto" expandiu por voz no Bloco de Notas (14/12) | Nenhuma | Nenhuma |
 | Voz nativa do Claude Code | 🟡 | `language: "pt"`, `voice: {enabled: true, mode: "hold"}` | JSON válido; demais chaves idênticas ao backup; `claude -p` sem aviso de esquema | Carregou; respondeu em pt-BR | Teste com voz | Segurar Espaço no Claude Code e falar |
 | Skill voice-to-prompt | ✅ | `~/.claude/skills/voice-to-prompt/SKILL.md` | `claude -p "/voice-to-prompt <fala bagunçada>"` | 12 seções, 9 `[CONFIRMAR]`, 3 perguntas, termos corrigidos, nada executado | Nenhuma | Nenhuma |
 | Handy (offline) | 🟡 | winget `cjpais.Handy` 0.10.3; script de configuração | Hash + assinatura; `configurar-handy.py --check` | Instalado; o script mostra as 6 mudanças corretamente | Onboarding + modelo | Abrir, baixar o Parakeet V3 e rodar o script |
@@ -38,7 +38,7 @@ Use `scripts/teste-ditado.html` no Chrome e campos vazios nos demais apps. **Nã
 | WhatsApp Web / app | Sim (app) | pendente | n/a | pendente | pendente | Só na caixa de texto, sem enviar |
 | PowerShell | Sim | pendente | n/a | pendente | pendente | Não tecle Enter |
 | Windows Terminal 1.25 | Sim | pendente | n/a | pendente | pendente | |
-| Bloco de Notas | Sim | pendente | n/a | pendente | pendente | |
+| Bloco de Notas | Sim | ✅ | n/a | pendente | pendente | 14/12: ditado ok, snippet expandiu, layout não mudou |
 
 Itens a observar em cada um: acentuação, pontuação, termos técnicos, texto no campo certo, Alt+Shift+Z, um snippet e se o layout do teclado mudou.
 
