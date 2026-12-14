@@ -1,0 +1,9 @@
+# backups locais contêm o settings.json completo do Claude Code e do Handy
+backups/*
+!backups/.gitkeep
+# prompts gerados pela skill podem conter detalhes de clientes
+prompts/gerados/*
+!prompts/gerados/.gitkeep
+__pycache__/
+# termos privados (nomes de clientes) ficam só no PC
+dicionario/privado/

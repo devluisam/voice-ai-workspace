@@ -1,0 +1,891 @@
+Claude
+claud,Claude
+Claude Code
+cloud code,Claude Code
+Anthropic
+antropic,Anthropic
+ChatGPT
+chat gpt,ChatGPT
+Codex
+OpenAI
+open ai,OpenAI
+Gemini
+Cursor
+MCP
+m c p,MCP
+LLM
+l l m,LLM
+RAG
+embeddings
+embedings,embeddings
+subagents
+sub agents,subagents
+Ollama
+olama,Ollama
+Hugging Face
+hugin face,Hugging Face
+LangChain
+lang chain,LangChain
+Wispr Flow
+whisper flow,Wispr Flow
+Midjourney
+mid journey,Midjourney
+ElevenLabs
+eleven labs,ElevenLabs
+n8n
+n 8 n,n8n
+React
+riact,React
+Next.js
+next js,Next.js
+TypeScript
+type script,TypeScript
+JavaScript
+java script,JavaScript
+Tailwind
+tail wind,Tailwind
+shadcn/ui
+shad cn,shadcn/ui
+Framer Motion
+frame motion,Framer Motion
+GSAP
+g sap,GSAP
+ScrollTrigger
+scroll trigger,ScrollTrigger
+Three.js
+three js,Three.js
+Vite
+Svelte
+svelt,Svelte
+Zustand
+zus tand,Zustand
+TanStack
+tan stack,TanStack
+ESLint
+es lint,ESLint
+useState
+use state,useState
+useEffect
+use effect,useEffect
+JSX
+j s x,JSX
+SSR
+s s r,SSR
+Node.js
+node js,Node.js
+Python
+paiton,Python
+FastAPI
+fast api,FastAPI
+NestJS
+nest js,NestJS
+Hono
+Bun
+GraphQL
+graph ql,GraphQL
+tRPC
+t rpc,tRPC
+Prisma
+Drizzle
+PostgreSQL
+post gres,PostgreSQL
+MySQL
+my sql,MySQL
+SQLite
+sql lite,SQLite
+MongoDB
+mongo db,MongoDB
+Supabase
+superbase,Supabase
+Firebase
+fire base,Firebase
+Redis
+rédis,Redis
+Docker
+doquer,Docker
+Dockerfile
+docker file,Dockerfile
+webhook
+web hook,webhook
+JWT
+j w t,JWT
+Stripe
+straipe,Stripe
+Git
+guit,Git
+GitHub
+git hub,GitHub
+Vercel
+versel,Vercel
+Netlify
+net lify,Netlify
+Cloudflare
+cloud flare,Cloudflare
+AWS
+a w s,AWS
+Azure
+ajur,Azure
+Railway
+rail way,Railway
+localhost
+localrost,localhost
+deploy
+deploi,deploy
+commitar
+comitar,commitar
+pull request
+pul request,pull request
+PowerShell
+power shell,PowerShell
+WSL
+w s l,WSL
+CI/CD
+ci cd,CI/CD
+nginx
+engine x,nginx
+Kubernetes
+kubernets,Kubernetes
+npm
+n p m,npm
+pnpm
+p n p m,pnpm
+Playwright
+playwrite,Playwright
+UI
+u i,UI
+UX
+u x,UX
+Figma
+figuima,Figma
+wireframe
+wire frame,wireframe
+landing page
+lending page,landing page
+dashboard
+dash board,dashboard
+SaaS
+navbar
+nav bar,navbar
+CTA
+c t a,CTA
+Lottie
+loti,Lottie
+SEO
+s e o,SEO
+CRM
+c r m,CRM
+MVP
+m v p,MVP
+LinkedIn
+linked in,LinkedIn
+WhatsApp
+whats app,WhatsApp
+Hotmart
+hot mart,Hotmart
+Kiwify
+kiwi fy,Kiwify
+Nuvemshop
+nuvem shop,Nuvemshop
+Vibe Hub
+vaib hub,Vibe Hub
+Royal Barbershop
+royal barber shop,Royal Barbershop
+devluisam
+dev luisam,devluisam
+BellaFlow
+bella flow,BellaFlow
+Retayna
+retaina,Retayna
+MEDATLAS
+med atlas,MEDATLAS
+claud code,Claude Code
+clóud code,Claude Code
+Claude Opus
+Claude Sonnet
+Claude Haiku
+CLAUDE.md
+cloud md,CLAUDE.md
+claude md,CLAUDE.md
+antrópic,Anthropic
+Opus
+Sonnet
+Haiku
+Fable
+chat g p t,ChatGPT
+chat jpt,ChatGPT
+GPT
+g p t,GPT
+open a i,OpenAI
+Google AI Studio
+Windsurf
+wind surf,Windsurf
+GitHub Copilot
+Copilot
+co pilot,Copilot
+MCP server
+imbeddings,embeddings
+tokens
+skills
+workflows
+work flows,workflows
+workflow
+work flow,workflow
+context window
+prompt
+prompt engineering
+fine-tuning
+fine tuning,fine-tuning
+Llama
+Mistral
+Groq
+Grok
+haggin face,Hugging Face
+leng chain,LangChain
+LangGraph
+lang graph,LangGraph
+LlamaIndex
+llama index,LlamaIndex
+vector database
+pgvector
+pg vector,pgvector
+Pinecone
+pine cone,Pinecone
+ChromaDB
+chroma db,ChromaDB
+Whisper
+uisper,Whisper
+wisper flow,Wispr Flow
+uisper flow,Wispr Flow
+agentes
+tool use
+function calling
+system prompt
+few-shot
+few shot,few-shot
+zero-shot
+chain of thought
+hallucination
+temperature
+Perplexity
+midjorney,Midjourney
+ene oito ene,n8n
+n oito n,n8n
+Make
+Zapier
+zappier,Zapier
+Stable Diffusion
+DALL-E
+Sora
+Runway
+Suno
+HeyGen
+hey gen,HeyGen
+Higgsfield
+higgs field,Higgsfield
+NotebookLM
+notebook lm,NotebookLM
+notebook l m,NotebookLM
+API key
+Vercel AI SDK
+OpenRouter
+open router,OpenRouter
+DeepSeek
+deep seek,DeepSeek
+dip seek,DeepSeek
+slash command
+structured output
+benchmark
+bench mark,benchmark
+evals
+guardrails
+guard rails,guardrails
+reranking
+re ranking,reranking
+chunks
+knowledge base
+agentic
+vibe coding
+vaibe coding,vibe coding
+Lovable
+Bolt.new
+bolt new,Bolt.new
+v0
+v zero,v0
+Replit
+ComfyUI
+comfy ui,ComfyUI
+speech-to-text
+speech to text,speech-to-text
+text-to-speech
+text to speech,text-to-speech
+Artifacts
+GPU
+React Native
+nextjs,Next.js
+next j s,Next.js
+nekst js,Next.js
+typescripti,TypeScript
+taipe script,TypeScript
+taip script,TypeScript
+javascripti,JavaScript
+java escript,JavaScript
+taiuind,Tailwind
+tailuind,Tailwind
+teilwind,Tailwind
+Tailwind CSS
+HTML
+h t m l,HTML
+CSS
+c s s,CSS
+shad c n,shadcn/ui
+shadcn ui,shadcn/ui
+chad cn,shadcn/ui
+shad ci en,shadcn/ui
+freimer motion,Framer Motion
+Motion
+gi sap,GSAP
+dji sap,GSAP
+escrol trigger,ScrollTrigger
+threejs,Three.js
+tri js,Three.js
+React Three Fiber
+react tree fiber,React Three Fiber
+Astro
+Vue
+Vue.js
+vue js,Vue.js
+Nuxt
+nuxt js,Nuxt
+naxt,Nuxt
+svelti,Svelte
+esvelte,Svelte
+SvelteKit
+svelte kit,SvelteKit
+svelt kit,SvelteKit
+Remix
+Redux
+ri dux,Redux
+redax,Redux
+ten stack,TanStack
+TanStack Query
+React Query
+React Hook Form
+Zod
+Radix UI
+Lucide
+e s lint,ESLint
+eslinte,ESLint
+Prettier
+pretier,Prettier
+Storybook
+story book,Storybook
+PostCSS
+post css,PostCSS
+Sass
+hooks
+useMemo
+use memo,useMemo
+useCallback
+use callback,useCallback
+useRef
+use ref,useRef
+useContext
+use context,useContext
+useRouter
+use router,useRouter
+props
+TSX
+t s x,TSX
+SSG
+s s g,SSG
+ISR
+i s r,ISR
+hydration
+Server Components
+Server Actions
+use client
+use server
+App Router
+page.tsx
+layout.tsx
+next.config.ts
+package.json
+package json,package.json
+tsconfig.json
+ts config,tsconfig.json
+.env
+ponto env,.env
+.env.local
+README
+ridmi,README
+Suspense
+DOM
+Lighthouse
+light house,Lighthouse
+Core Web Vitals
+Turbopack
+turbo pack,Turbopack
+Webpack
+web pack,Webpack
+Turborepo
+turbo repo,Turborepo
+monorepo
+mono repo,monorepo
+esbuild
+es build,esbuild
+Lenis
+Swiper
+Recharts
+re charts,Recharts
+Chart.js
+chart js,Chart.js
+D3.js
+d3 js,D3.js
+Mapbox
+map box,Mapbox
+next/image
+next-themes
+React Router
+Expo
+Capacitor
+PWA
+p w a,PWA
+Service Worker
+WebGL
+web gl,WebGL
+shaders
+SVG
+s v g,SVG
+DaisyUI
+daisy ui,DaisyUI
+Bootstrap
+styled-components
+styled components,styled-components
+clsx
+Sonner
+TipTap
+tip tap,TipTap
+nodejs,Node.js
+nodi js,Node.js
+paython,Python
+fest api,FastAPI
+Django
+Express
+express js,Express
+nesti js,NestJS
+Deno
+API
+a p i,API
+API REST
+RESTful
+rest full,RESTful
+graph q l,GraphQL
+graf ql,GraphQL
+t r p c,tRPC
+gRPC
+g rpc,gRPC
+postgre sql,PostgreSQL
+post gre sql,PostgreSQL
+postgres sql,PostgreSQL
+postgree,PostgreSQL
+Postgres
+mai sql,MySQL
+sequel lite,SQLite
+s q lite,SQLite
+SQL
+mongo d b,MongoDB
+supa base,Supabase
+supabeis,Supabase
+Supabase Auth
+Supabase Storage
+Edge Functions
+RLS
+r l s,RLS
+Firestore
+fire store,Firestore
+Upstash
+up stash,Upstash
+dóquer,Docker
+Docker Compose
+webhooks
+web hooks,webhooks
+OAuth
+NextAuth
+next auth,NextAuth
+Auth.js
+auth js,Auth.js
+Clerk
+middleware
+middle ware,middleware
+endpoint
+end point,endpoint
+endpoints
+end points,endpoints
+CRUD
+ORM
+o r m,ORM
+migration
+seed
+schema
+queue
+cron
+cron job
+WebSocket
+web socket,WebSocket
+Socket.IO
+socket io,Socket.IO
+Mercado Pago
+Pix
+Asaas
+Resend
+SendGrid
+send grid,SendGrid
+Nodemailer
+node mailer,Nodemailer
+Twilio
+tuilio,Twilio
+Evolution API
+Z-API
+WhatsApp Cloud API
+HTTP
+h t t p,HTTP
+CORS
+JSON
+UUID
+u u i d,UUID
+payload
+pay load,payload
+rate limit
+cache
+CDN
+c d n,CDN
+TypeORM
+type orm,TypeORM
+Laravel
+PHP
+Golang
+go lang,Golang
+Trigger.dev
+trigger dev,Trigger.dev
+Cloudinary
+UploadThing
+upload thing,UploadThing
+PostHog
+post hog,PostHog
+Google Analytics
+OpenAPI
+open api,OpenAPI
+Swagger
+Postman
+Pydantic
+paidantic,Pydantic
+pandas
+Jupyter
+venv
+v env,venv
+async/await
+guiti,Git
+guit hub,GitHub
+guitirub,GitHub
+GitHub Actions
+GitHub Pages
+GitLab
+git lab,GitLab
+guit lab,GitLab
+vercell,Vercel
+versell,Vercel
+netlifai,Netlify
+netlifly,Netlify
+cloudfler,Cloudflare
+claud fler,Cloudflare
+Cloudflare Workers
+Wrangler
+S3
+s three,S3
+Lambda
+EC2
+ec 2,EC2
+CloudFront
+cloud front,CloudFront
+Google Cloud
+GCP
+g c p,GCP
+asure,Azure
+Neon
+Render
+Fly.io
+fly io,Fly.io
+DigitalOcean
+digital ocean,DigitalOcean
+Docker Desktop
+diploi,deploy
+deployment
+deployar
+deploiar,deployar
+diploiar,deployar
+commit
+push
+pull
+pull riquest,pull request
+pool request,pull request
+code review
+branch
+brench,branch
+merge
+mergi,merge
+mergear
+mergiar,mergear
+rebase
+re base,rebase
+ribeis,rebase
+checkout
+stash
+cherry-pick
+cherry pick,cherry-pick
+git push
+git pull
+git status
+git diff
+git stash
+git rebase
+.gitignore
+git ignore,.gitignore
+release
+buildar
+bildar,buildar
+build
+debugar
+terminal
+Bash
+Git Bash
+c i c d,CI/CD
+pipeline
+pipe line,pipeline
+DNS
+d n s,DNS
+SSL
+s s l,SSL
+HTTPS
+h t t p s,HTTPS
+CNAME
+c name,CNAME
+Registro.br
+registro br,Registro.br
+enginex,nginx
+cubernetes,Kubernetes
+kubernetis,Kubernetes
+yarn
+npx
+n p x,npx
+npm run dev
+npm run build
+winget
+win get,winget
+play write,Playwright
+Vitest
+Jest
+Cypress
+saipress,Cypress
+Sentry
+sentri,Sentry
+E2E
+end-to-end
+end to end,end-to-end
+dev server
+hot reload
+environment variables
+SSH
+s s h,SSH
+VPS
+v p s,VPS
+VS Code
+v s code,VS Code
+Visual Studio Code
+Obsidian
+Notion
+Slack
+Discord
+Tauri
+serverless
+server less,serverless
+ngrok
+n grok,ngrok
+UI/UX
+fig ma,Figma
+FigJam
+fig jam,FigJam
+design system
+mockup
+mock up,mockup
+protótipo
+lendin page,landing page
+dashbord,dashboard
+responsividade
+typography
+layout
+sidebar
+side bar,sidebar
+hero section
+call to action
+onboarding
+on boarding,onboarding
+grid
+flexbox
+flex box,flexbox
+breakpoint
+break point,breakpoint
+dark mode
+light mode
+design tokens
+glassmorphism
+glass morphism,glassmorphism
+bento grid
+microinteração
+microinterações
+Dribbble
+Behance
+Framer
+freimer,Framer
+Webflow
+web flow,Webflow
+Spline
+splaine,Spline
+Rive
+Canva
+Photoshop
+After Effects
+CapCut
+cap cut,CapCut
+Blender
+heatmap
+heat map,heatmap
+WCAG
+w c a g,WCAG
+moodboard
+mood board,moodboard
+skeleton
+toast
+dropdown
+drop down,dropdown
+tooltip
+tool tip,tooltip
+keyframes
+key frames,keyframes
+viewport
+view port,viewport
+favicon
+Open Graph
+Google Fonts
+branding
+copywriting
+copy writing,copywriting
+copy
+leads
+tráfego pago
+conversão
+e-commerce
+ecommerce,e-commerce
+marketplace
+market place,marketplace
+B2B
+b to b,B2B
+bi tu bi,B2B
+B2C
+b to c,B2C
+funil de vendas
+ROI
+CAC
+LTV
+l t v,LTV
+churn
+tchurn,churn
+MRR
+KPI
+k p i,KPI
+OKR
+Meta Ads
+Google Ads
+Instagram
+linkedim,LinkedIn
+TikTok
+tik tok,TikTok
+YouTube
+you tube,YouTube
+WhatsApp Business
+kiwifai,Kiwify
+Shopify
+shopifai,Shopify
+freelancer
+free lancer,freelancer
+freela
+Upwork
+up work,Upwork
+Fiverr
+fiver,Fiverr
+faiver,Fiverr
+proposta comercial
+briefing
+brifing,briefing
+MEI
+CNPJ
+c n p j,CNPJ
+cê ene pê jota,CNPJ
+CPF
+c p f,CPF
+nota fiscal
+pitch
+pitch deck
+storytelling
+story telling,storytelling
+headline
+head line,headline
+social media
+Reels
+Stories
+follow-up
+follow up,follow-up
+upsell
+up sell,upsell
+cross-sell
+cross sell,cross-sell
+Google Search Console
+Meta Pixel
+UTM
+u t m,UTM
+Calendly
+Linktree
+link tree,Linktree
+stakeholder
+stake holder,stakeholder
+deadline
+dead line,deadline
+roadmap
+road map,roadmap
+backlog
+back log,backlog
+Scrum
+Kanban
+low-code
+low code,low-code
+no-code
+check-in
+check-out
+Viver Amazônia
+Conecta Escola
+dev luis am,devluisam
+bela flow,BellaFlow
+retaína,Retayna
+BODY OS
+Manaus
+Amazonas
+Amazônia
+LuckyDraw
+lucky draw,LuckyDraw
+Clutch Club
+Jarvis
+OpenJarvis
+open jarvis,OpenJarvis
+HyperFrames
+hyper frames,HyperFrames
+claude-mem
+claude mem,claude-mem

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teste de ditado: Voice AI Workspace</title>
+<style>
+  :root { color-scheme: dark; --bg:#111214; --fg:#e9e7e2; --mut:#9a978f; --ok:#5fbf7f; --bad:#e0685c; --line:#2a2b2f; --acc:#d9b45a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  p.sub { color: var(--mut); margin: 0 0 24px; }
+  label { display:block; font-weight:600; margin: 20px 0 6px; }
+  select, textarea, button { font: inherit; color: inherit; background: #1a1b1e; border: 1px solid var(--line); border-radius: 8px; }
+  select { padding: 8px 10px; width: 100%; }
+  .ref { padding: 14px 16px; border-left: 3px solid var(--acc); background:#18191c; border-radius: 0 8px 8px 0; }
+  textarea { width:100%; min-height: 130px; padding: 12px; resize: vertical; }
+  textarea:focus, select:focus, button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+  .row { display:flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  button { padding: 9px 16px; cursor: pointer; }
+  button.primary { background: var(--acc); color: #111; border-color: var(--acc); font-weight: 600; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 20px; }
+  .card { border:1px solid var(--line); border-radius: 8px; padding: 12px; }
+  .card b { display:block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .card span { color: var(--mut); font-size: .85rem; }
+  .diff { margin-top: 16px; padding: 12px; border:1px solid var(--line); border-radius: 8px; line-height: 2; }
+  .diff .miss { color: var(--bad); text-decoration: line-through; }
+  .diff .extra { color: var(--acc); }
+  .diff .hit { color: var(--ok); }
+  ul { padding-left: 20px; }
+  small { color: var(--mut); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Teste de ditado</h1>
+  <p class="sub">Funciona offline. Nada é enviado: o texto fica só nesta página. Clique na caixa, segure o atalho de ditado e leia a frase de referência em voz normal.</p>
+
+  <label for="frase">Frase de referência</label>
+  <select id="frase"></select>
+  <div class="ref" id="ref" aria-live="polite"></div>
+
+  <label for="saida">Texto ditado</label>
+  <textarea id="saida" placeholder="Clique aqui e dite (Ctrl+Win na Wispr Flow, Win+H no Windows, Ctrl+Alt+Espaço no Handy)"></textarea>
+  <div class="row">
+    <button class="primary" id="avaliar">Avaliar</button>
+    <button id="limpar">Limpar</button>
+    <button id="copiar">Copiar resultado</button>
+  </div>
+
+  <div class="grid" id="metricas" hidden>
+    <div class="card"><b id="m-pal">-</b><span>palavras corretas</span></div>
+    <div class="card"><b id="m-ter">-</b><span>termos técnicos certos</span></div>
+    <div class="card"><b id="m-ace">-</b><span>acentos preservados</span></div>
+    <div class="card"><b id="m-pon">-</b><span>pontuação final</span></div>
+  </div>
+  <div class="diff" id="diff" hidden></div>
+  <div id="falhas"></div>
+  <p><small>Ferramenta testada: anote no relatório (relatorios/validacao-final.md) o resultado de cada uma.</small></p>
+</main>
+<script>
+const FRASES = [
+  { t: "Crie uma landing page em Next.js com Tailwind CSS e faça o deploy na Vercel.", termos: ["landing page","Next.js","Tailwind CSS","deploy","Vercel"] },
+  { t: "O Claude Code vai criar a API REST com Node.js, Prisma e PostgreSQL no Supabase.", termos: ["Claude Code","API REST","Node.js","Prisma","PostgreSQL","Supabase"] },
+  { t: "Faça um commit, dê push na branch e abra um pull request no GitHub.", termos: ["commit","push","branch","pull request","GitHub"] },
+  { t: "A sessão de autenticação expira após trinta minutos; a função não é pública.", termos: [] },
+  { t: "Melhore o hero section, a navbar e o CTA do dashboard do SaaS Conecta Escola.", termos: ["hero section","navbar","CTA","dashboard","SaaS","Conecta Escola"] },
+  { t: "Mande a proposta para o Viver Amazônia pelo WhatsApp Business amanhã às 9h.", termos: ["Viver Amazônia","WhatsApp Business"] },
+  { t: "Use TypeScript, React, Shadcn UI e Framer Motion; rode os testes no Docker.", termos: ["TypeScript","React","Shadcn UI","Framer Motion","Docker"] },
+];
+const $ = (id) => document.getElementById(id);
+FRASES.forEach((f, i) => $("frase").add(new Option(`${i + 1}. ${f.t.slice(0, 70)}${f.t.length > 70 ? "…" : ""}`, i)));
+const atual = () => FRASES[+$("frase").value];
+const mostrar = () => { $("ref").textContent = atual().t; };
+$("frase").addEventListener("change", mostrar); mostrar();
+
+const norm = (s) => s.toLowerCase().replace(/[.,;:!?"“”()]/g, " ").replace(/\s+/g, " ").trim();
+const semAcento = (s) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "");
+
+function lcs(a, b) {
+  const m = a.length, n = b.length, d = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--)
+    d[i][j] = a[i] === b[j] ? d[i + 1][j + 1] + 1 : Math.max(d[i + 1][j], d[i][j + 1]);
+  const ops = []; let i = 0, j = 0;
+  while (i < m && j < n) {
+    if (a[i] === b[j]) { ops.push(["hit", a[i]]); i++; j++; }
+    else if (d[i + 1][j] >= d[i][j + 1]) ops.push(["miss", a[i++]]);
+    else ops.push(["extra", b[j++]]);
+  }
+  while (i < m) ops.push(["miss", a[i++]]);
+  while (j < n) ops.push(["extra", b[j++]]);
+  return ops;
+}
+
+$("avaliar").addEventListener("click", () => {
+  const ref = atual(), txt = $("saida").value.trim();
+  if (!txt) { $("saida").focus(); return; }
+  const a = norm(ref.t).split(" "), b = norm(txt).split(" ");
+  const ops = lcs(a, b), hits = ops.filter(o => o[0] === "hit").length;
+  $("m-pal").textContent = `${Math.round(100 * hits / a.length)}%`;
+  const ok = ref.termos.filter(t => txt.includes(t));
+  $("m-ter").textContent = ref.termos.length ? `${ok.length}/${ref.termos.length}` : "n/a";
+  const acentuadas = a.filter(w => w !== semAcento(w));
+  const bset = new Set(b);
+  const acOk = acentuadas.filter(w => bset.has(w));
+  $("m-ace").textContent = acentuadas.length ? `${acOk.length}/${acentuadas.length}` : "n/a";
+  $("m-pon").textContent = /[.!?]$/.test(txt) ? "sim" : "não";
+  $("metricas").hidden = false;
+  $("diff").hidden = false;
+  $("diff").innerHTML = ops.map(([k, w]) => `<span class="${k}">${w.replace(/[<&]/g, c => c === "<" ? "&lt;" : "&amp;")}</span>`).join(" ");
+  const faltam = ref.termos.filter(t => !txt.includes(t));
+  const semAc = acentuadas.filter(w => !bset.has(w));
+  $("falhas").innerHTML = (faltam.length || semAc.length)
+    ? `<ul>${faltam.map(t => `<li>Termo com grafia diferente ou ausente: <b>${t}</b> (adicione ao dicionário se se repetir)</li>`).join("")}${semAc.map(w => `<li>Acento perdido ou palavra trocada: <b>${w}</b></li>`).join("")}</ul>`
+    : "<p>Sem falhas em termos e acentos.</p>";
+});
+$("limpar").addEventListener("click", () => { $("saida").value = ""; $("metricas").hidden = $("diff").hidden = true; $("falhas").innerHTML = ""; $("saida").focus(); });
+$("copiar").addEventListener("click", () => navigator.clipboard.writeText(
+  `Frase ${+$("frase").value + 1} | palavras ${$("m-pal").textContent} | termos ${$("m-ter").textContent} | acentos ${$("m-ace").textContent} | ponto final ${$("m-pon").textContent}\nDitado: ${$("saida").value}`));
+</script>
+</body>
+</html>
